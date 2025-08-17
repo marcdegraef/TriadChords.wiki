@@ -50,7 +50,7 @@ The remaining parameters are specialized for either two-chord or three-chord pro
 
 The parameters for the three-chord progression define the number of pixels per interval (*scale*) in the hexagonal representation; the number of intervals along the horizontal axis (*interval_range*); the background color for the segments outside of the hexagonal plot (*bg*); an option to perform a background subtraction using a degree 3 polynomial fit (*bgsubtract*); and the names of the output tiff files for dissonance (*dissonance_file*) and tension (*tension_file*) plots. 
 
-#Example for a Two-Chord Progression#
+# Example for a Two-Chord Progression #
 
 Consider a sequence of two major chords, i.e., *triad1* = (0, 4, 7) and *triad2* = (0,4,7).  We use 7 upper partials and the $0.88^n$ timbre type (type 1). Setting the *sonority_file* parameter to *major-major.eps*, and running the program produces the .eps file which was then converted to major-major.pdf using the GhostScript ps2pdf utility program.  The image below is a screen shot of this program output.
 
@@ -58,7 +58,7 @@ Consider a sequence of two major chords, i.e., *triad1* = (0, 4, 7) and *triad2*
 
 The fixed chord is C-major, and the second (sliding) major chord starts two octaves below the fixed chord and slides continuously to two octaves above the fixed chord.  The plot shows sonority curves from 1 partial (yellow) to the maximum number of partials (red), in this case 7.  Note that in addition to the equivalent C-major chords, we also find high sonority for F-major and G-major, both of which belong to the key of C-major [C-major, D-minor, E-minor, F-major, G-major, A-minor, B-diminished].  Repeating this exercise with a minor sliding chord produces all three minor chords with high sonority, and similarly, a sliding diminished chord produces (among others) B-diminished as a high sonority chord.  
 
-#Example for a Three-Chord Progression#
+# Example for a Three-Chord Progression #
 
 For a three-chord progression, we set the *triad3* chord to a non-zero value; for instance, let's put all three chords to major chords (0, 4, 7).  The parameters *scale* and *interval_range* determine (1) how many intervals there are along the horizontal axis of the hexagonal plot, so that a value of *interval_range*=24 generates two octaves from left to right; (2) the product of the two parameters sets the number of pixels along the horizontal direction of the plot (for *scale*=60 and *interval_range*=24 there are thus 60 $\times$ 24 + 1 = 1,441 horizontal pixels; the vertical direction is scaled by $\sqrt{3}/2$, as expected for a hexagon. The default values of *bw*='w' and *bgsubtract*='y' will ensure that the region outside of the hexagon is white, and the overall background is subtracted by a 2D surface fit.  Finally, dissonance and tension are stored in two separate .tiff maps.  For a three-chord series of major chords, the output is shown below (dissonance on the left, tension on the right).  
 
