@@ -8,7 +8,7 @@ The side bar includes instructions for configuring the code once it has been com
 2. _**TriadPlots**_: produces color maps of the same quantities as a function of the lower and upper interval of the triad chord.
 3. _**TriadProgression**_: produces sonority profiles for a two-chord progression (.eps format) or color maps for a three-chord progression.
 
-One notable difference between this package and plots available in the literature is that the maps make use of a hexagonal grid to represent the various quantities.  Doing so, highlights and intrinsic symmetry that apparently has not been reported before... The image below shows this relation between the chords as well as which steps need to be taken to resolve say, a diminished chord into either a major or a minor chord (including the setting of these chords).
+One notable difference between this package and plots available in the literature is that the maps make use of a hexagonal grid to represent the various quantities.  Doing so, highlights an intrinsic symmetry that apparently has not been reported before... The image below shows this relation between the chords as well as which intervals need to be changed to resolve, say, a diminished chord into either a major or a minor chord (including the setting of these chords).
 
 ![Hexagonal arrangement of the basic triad chords.](images/hexagonal.png)
 
