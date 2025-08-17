@@ -1,0 +1,1 @@
+_Wiki pages are maintained by M. De Graef; they are part of the TriadChords package and fall under the same copyright (BSD3)._
