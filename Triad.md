@@ -1,4 +1,4 @@
-##Triad##
+# Triad #
 
 This is the most basic program in this package.  It will read the **TriadConfig.txt** file and produce a list of values for the basic triad chords that have the f1 value from the configuration file as their root tone.  The program computes the *Dissonance*, *Tension*, *Modality*, and *Instability* of the major, minor, augmented, diminished, and suspended-4th triad chords in each of the three settings (root and 2 inversions).  The computations are performed based on the parameter settings in the configuration file.
 
